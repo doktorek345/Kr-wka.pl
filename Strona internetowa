@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Śmiejąca się krowa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f8ff;
+      color: #333;
+    }
+    header {
+      background: #0077cc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header svg {
+      width: 80px;
+      height: 80px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    nav {
+      background: #005fa3;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(to right, #0077cc, #00aaff);
+      color: white;
+    }
+    .content {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    footer {
+      background: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Proste logo: krowa uśmiechnięta (symboliczne) -->
+    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <!-- Głowa -->
+      <circle cx="50" cy="50" r="40" fill="white" stroke="black" stroke-width="3"/>
+      <!-- Oczy -->
+      <circle cx="35" cy="45" r="5" fill="black"/>
+      <circle cx="65" cy="45" r="5" fill="black"/>
+      <!-- Uśmiech -->
+      <path d="M35 65 Q50 80 65 65" stroke="black" stroke-width="3" fill="transparent"/>
+      <!-- Rogi -->
+      <path d="M25 25 Q20 10 35 20" stroke="black" stroke-width="3" fill="none"/>
+      <path d="M75 25 Q80 10 65 20" stroke="black" stroke-width="3" fill="none"/>
+    </svg>
+    <h1>Śmiejąca się krowa</h1>
+    <p>Strona dla ludzi – uśmiech gwarantowany 🐮</p>
+  </header>
+
+  <nav>
+    <a href="#o-nas">O nas</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Witaj na naszej stronie!</h2>
+    <p>Śmiejąca się krowa to symbol radości, przyjaźni i pozytywnej energii.</p>
+  </section>
+
+  <section class="content" id="o-nas">
+    <h2>O nas</h2>
+    <p>
+      Jesteśmy grupą ludzi, którzy wierzą, że uśmiech potrafi zmienić świat.  
+      Nasze logo – śmiejąca się krowa – to przypomnienie, że każdy dzień można zacząć z radością.
+    </p>
+  </section>
+
+  <section class="content" id="kontakt">
+    <h2>Kontakt</h2>
+    <p>
+      📧 Email: kontakt@smiejacakrowa.pl <br>
+      📍 Adres: Niebieska Dolina 123, Polska
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Śmiejąca się krowa – Wszystkie prawa zastrzeżone</p>
+  </footer>
+
+</body>
+</html>
